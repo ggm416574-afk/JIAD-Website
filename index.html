@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071225">
+  <meta name="description" content="JIAD — مشروع نظام وتجارب برمجية مفتوحة المصدر.">
+  <title>JIAD — ابتكار بلا حدود</title>
+  <style>
+    :root{color-scheme:dark;--bg:#06101f;--panel:#0d1b30;--line:#1b3553;--cyan:#42c8ff;--muted:#a8b8ca;--white:#f4f8ff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#12345a 0,transparent 42%),var(--bg);color:var(--white);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.7}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
+    header{display:flex;align-items:center;justify-content:space-between;padding:22px 0;border-bottom:1px solid #ffffff12}
+    .brand{font-size:1.5rem;font-weight:900;letter-spacing:2px;color:var(--cyan)}nav{display:flex;gap:20px;color:var(--muted);font-size:.95rem}
+    .lang{border:1px solid var(--line);background:#10233b;color:var(--white);border-radius:10px;padding:8px 12px;cursor:pointer}
+    .hero{padding:100px 0 78px;text-align:center}.eyebrow{color:var(--cyan);font-weight:700;letter-spacing:2px}
+    h1{font-size:clamp(2.6rem,8vw,5.6rem);line-height:1.12;margin:15px 0}.hero p{max-width:680px;margin:20px auto;color:var(--muted);font-size:1.15rem}
+    .actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:12px 20px;border-radius:12px;font-weight:750;border:1px solid var(--line);background:#10233b}.primary{background:var(--cyan);color:#03101d;border-color:var(--cyan)}
+    section{padding:48px 0}.section-title{font-size:2rem;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 24px}
+    .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#10223a,#0a1729);border:1px solid var(--line);border-radius:18px;padding:23px}.card .symbol{font-size:1.8rem}.card h3{margin:10px 0 5px}.card p{color:var(--muted);margin:0}
+    .status{display:inline-block;margin-top:15px;padding:4px 10px;border-radius:99px;background:#18324a;color:#9bdfff;font-size:.82rem}
+    .notice{border:1px solid #755d2d;background:#332813;color:#f6dfaa;border-radius:14px;padding:16px;margin-top:20px}
+    footer{border-top:1px solid #ffffff12;padding:28px 0;color:var(--muted);text-align:center}
+    [data-en]{display:none}body.en{direction:ltr}body.en [data-ar]{display:none}body.en [data-en]{display:inline}body.en .ar-block{display:none}body.en .en-block{display:block} .en-block{display:none}
+    @media(max-width:760px){nav{display:none}.grid{grid-template-columns:1fr}.hero{padding:70px 0 48px}section{padding:35px 0}}
+  </style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#">JIAD</a>
+    <nav><a href="#about"><span data-ar>عن المشروع</span><span data-en>About</span></a><a href="#projects"><span data-ar>المشاريع</span><span data-en>Projects</span></a><a href="#links"><span data-ar>الروابط</span><span data-en>Links</span></a></nav>
+    <button class="lang" id="lang" type="button">English</button>
+  </header>
+  <main>
+    <div class="hero">
+      <div class="eyebrow">JIAD PROJECT</div>
+      <h1><span data-ar>تقنية تصنع<br>المستقبل.</span><span data-en>Building<br>what's next.</span></h1>
+      <p data-ar>مشروع مستقل لتطوير تجارب برمجية وأدوات رقمية، بخطوات مفتوحة وتطوير مستمر.</p>
+      <p data-en>An independent project exploring software experiences and digital tools through open development.</p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/ggm416574-afk/JIAD-OS" target="_blank" rel="noopener"><span data-ar>استكشف JIAD OS</span><span data-en>Explore JIAD OS</span></a>
+        <a class="btn" href="https://github.com/ggm416574-afk/JIAD-Website" target="_blank" rel="noopener"><span data-ar>كود الموقع</span><span data-en>Website source</span></a>
+      </div>
+    </div>
+    <section id="about">
+      <h2 class="section-title"><span data-ar>عن JIAD</span><span data-en>About JIAD</span></h2>
+      <p class="sub"><span data-ar>نبني النماذج الأولية، نختبرها، ثم نحسّنها — مع توضيح ما هو جاهز وما يزال قيد التطوير.</span><span data-en>We prototype, test, and improve — clearly separating working features from work in progress.</span></p>
+      <div class="notice"><strong><span data-ar>تنبيه:</span><span data-en>Project status:</span></strong> <span data-ar>المشروع في مرحلة التطوير. لا يعني وجود صفحة أو مستودع أن نظام تشغيل كاملًا أصبح جاهزًا للتثبيت.</span><span data-en>This project is under development. A project page or repository does not mean a complete installable operating system is ready.</span></div>
+    </section>
+    <section id="projects">
+      <h2 class="section-title"><span data-ar>المشاريع</span><span data-en>Projects</span></h2>
+      <p class="sub"><span data-ar>مساحات العمل الحالية ضمن منظومة JIAD.</span><span data-en>Current workspaces in the JIAD project.</span></p>
+      <div class="grid">
+        <article class="card"><div class="symbol">◈</div><h3>JIAD OS</h3><p><span data-ar>مشروع نظام مبني على أساس Android Open Source Project، مع أدوات وواجهات تجريبية.</span><span data-en>An Android Open Source Project-based OS initiative with experimental interfaces and tools.</span></p><span class="status"><span data-ar>قيد التطوير</span><span data-en>In development</span></span></article>
+        <article class="card"><div class="symbol">⌘</div><h3>JIAD AI Remote</h3><p><span data-ar>تجربة اتصال بين Android وWindows. النسخة الأولية محدودة وتعمل على الشبكة المحلية.</span><span data-en>An Android-to-Windows connection prototype. The initial version is limited to local-network use.</span></p><span class="status"><span data-ar>نسخة أولية</span><span data-en>Prototype</span></span></article>
+        <article class="card"><div class="symbol">⌁</div><h3>JIAD Browser</h3><p><span data-ar>متصفح تجريبي مبني باستخدام Android WebView.</span><span data-en>An experimental browser built with Android WebView.</span></p><span class="status"><span data-ar>تجريبي</span><span data-en>Experimental</span></span></article>
+      </div>
+    </section>
+    <section id="links">
+      <h2 class="section-title"><span data-ar>تابع التطوير</span><span data-en>Follow development</span></h2>
+      <p class="sub"><span data-ar>المصدر والتحديثات متاحة عبر GitHub.</span><span data-en>Source code and development updates are available on GitHub.</span></p>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/ggm416574-afk/JIAD-OS" target="_blank" rel="noopener">JIAD-OS ↗</a>
+        <a class="btn" href="https://github.com/ggm416574-afk/JIAD-Website" target="_blank" rel="noopener">JIAD-Website ↗</a>
+        <a class="btn" href="https://github.com/ggm416574-afk/JIAD-OS/actions" target="_blank" rel="noopener"><span data-ar>البناء والتحديثات</span><span data-en>Builds & updates</span> ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer>© <span id="year"></span> JIAD Project · <span data-ar>مشروع مستقل وغير تابع لـ Google أو Android.</span><span data-en>Independent project, not affiliated with Google or Android.</span></footer>
+</div>
+<script>
+  const btn=document.getElementById('lang');
+  btn.addEventListener('click',()=>{const en=document.body.classList.toggle('en');document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';btn.textContent=en?'العربية':'English';});
+  document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
